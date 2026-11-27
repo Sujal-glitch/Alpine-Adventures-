@@ -1,0 +1,6 @@
+{
+  "name": "Alpine Adventures",
+  "description": "Siliguri-based Eastern Himalayas & North East India tour desk curating 20 local-partner circuits across Sikkim, Meghalaya, Bhutan, and Arunachal Pradesh.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
